@@ -1,0 +1,13 @@
+# IDE / outils de développement
+.refact/
+
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
+
+# Fichiers PDF de l'énoncé
+*.pdf
+
+# Fichiers temporaires
+readme.txt
+README;md
