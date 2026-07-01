@@ -13,7 +13,7 @@ Application web PHP permettant aux membres de la faculté de **vérifier la disp
 ## 🏗️ Architecture MVC
 
 ```
-app_Version1/
+application-web-reservation-salles/
 ├── index.php           # Point d'entrée
 ├── Controller.php      # Actions (authentifier, index, deconnexion)
 ├── Model.php           # Accès base de données (PDO)
@@ -109,7 +109,7 @@ CREATE TABLE userTokens (
 
 1. Cloner le dépôt dans le dossier `htdocs` (ou `www`) :
    ```bash
-   git clone https://github.com/<votre-username>/<nom-du-repo>.git
+   git clone https://github.com/<votre-username>/application-web-reservation-salles.git
    ```
 
 2. Importer la base de données :
@@ -124,7 +124,7 @@ CREATE TABLE userTokens (
 
 4. Accéder à l'application :
    ```
-   http://localhost/<nom-du-dossier>/index.php
+   http://localhost/application-web-reservation-salles/index.php
    ```
 
 ---
